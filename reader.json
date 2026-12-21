@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "gonit-9-10",
+  "repo": "softwarebind/boi-reader-gonit-9-10",
+  "title": "গণিত",
+  "subtitle": "নবম ও দশম শ্রেণি",
+  "classLevels": [
+    9,
+    10
+  ],
+  "source": "NCTB",
+  "pageDir": "pages-svg",
+  "figuresDir": "figures",
+  "totalPages": 356,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-21T18:57:52.933Z"
+}
